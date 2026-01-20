@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <title>Unit Conversions</title>
+  </head>
+  <body>
+    <header>
+      <h4>Unit Conversions</h4>
+      <section id="home">
+        <nav>
+          <a href="/#temperature"><button>temperature</button></a>
+          <a href="/#weight"><button>weight</button></a>
+          <a href="/#distance"><button>distance</button></a>
+        </nav>
+      </section>
+    </header>
+    <div class="container">
+      <section id="temperature">
+        <div class="conversions-container" id="temp">
+          <figure>
+            <!-- <img src="" alt="" width="200px" /> -->
+            <span class="material-symbols-rounded" style="font-size: 200px">
+              thermometer
+            </span>
+            <figcaption>Celcious to Farenheit Conversions</figcaption>
+          </figure>
+          <article>
+            <fieldset>
+              <legend>Temperature</legend>
+              <div>
+                <label for="celcius">Celcius</label>
+                <input name="celcius" id="celcius" type="number" />
+              </div>
+              <button onclick="convertCelciusToFarenheit()">Convert</button>
+              <div>
+                <input readonly name="farenheit" id="farenheit" type="number" />
+                <label for="farenheit">Farenheit</label>
+              </div>
+            </fieldset>
+            <aside>with the calculation "(C × 9/5) + 32"</aside>
+          </article>
+        </div>
+      </section>
+      <section id="weight">
+        <div class="conversions-container" id="wgt">
+          <figure>
+            <!-- <img src="" alt="" width="200px" /> -->
+            <span class="material-symbols-rounded" style="font-size: 200px">
+              weight
+            </span>
+            <figcaption>Kilograms to Pounds Conversion</figcaption>
+          </figure>
+          <article>
+            <fieldset>
+              <legend>Weight</legend>
+              <div>
+                <label for="kilograms">Kilograms</label>
+                <input name="kilograms" id="kilograms" type="number" />
+              </div>
+              <button onclick="convertKilogramsToPounds()">Convert</button>
+              <div>
+                <input readonly name="pounds" id="pounds" type="number" />
+                <label for="pounds">Pounds</label>
+              </div>
+            </fieldset>
+            <aside>with the calculation "kg x 2.205"</aside>
+          </article>
+        </div>
+      </section>
+      <section id="distance">
+        <div class="conversions-container" id="dst">
+          <figure>
+            <!-- <img src="" alt="" width="200px" /> -->
+            <span class="material-symbols-rounded" style="font-size: 200px">
+              speed
+            </span>
+            <figcaption>Kilometer to Mile Conversion</figcaption>
+          </figure>
+          <article>
+            <fieldset>
+              <legend>Distance</legend>
+              <div>
+                <label for="kilometers">Kilometers</label>
+                <input name="kilometers" id="kilometers" type="number" />
+              </div>
+              <button onclick="convertKilometersToMiles()">Convert</button>
+              <div>
+                <input readonly name="miles" id="miles" type="number" />
+                <label for="miles">Miles</label>
+              </div>
+            </fieldset>
+            <aside>with the calculation "km ÷ 1.609"</aside>
+          </article>
+        </div>
+      </section>
+    </div>
+    <div id="go-home">
+      <button onclick="goHome()">
+        <span class="material-symbols-rounded"> home </span>
+      </button>
+    </div>
+    <footer>
+      Learn more about HTML/CSS/JS as a part of INT250 CSS Framework
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
